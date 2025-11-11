@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy 2 elements to &apos;TP5_CorbaBanque_Client/src&apos;&#x0D;&#x0A;- Original project: &apos;TP5_CorbaBanque_Server&apos;&#x0D;&#x0A;- Destination element: &apos;TP5_CorbaBanque_Client/src&apos;&#x0D;&#x0A;- Original elements:&#x0D;&#x0A;     jndi.properties&#x0D;&#x0A;     Banque.idl" description="Copy files" destination="=TP5_CorbaBanque_Client/src" element1="src/jndi.properties" element2="src/Banque.idl" files="2" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1762848946233" units="0" version="1.0"/>
+</session>
